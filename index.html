@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="/mark.svg" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DataPilot · Analytics workspace</title>
+    <link rel="stylesheet" href="font.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="#b4a4ff"
+          stroke-width="3.8"
+        >
+          <path d="M4 27V5h9a11 11 0 0 1 0 22H9" />
+          <path d="M11 21V12h3a4 4 0 0 1 0 8h-3" /></svg
+        >DataPilot
+      </div>
+      <nav>
+        <button data-page="ask" class="active">Analysis</button
+        ><button data-page="model">Model lab</button
+        ><button data-page="quality">Data quality</button
+        ><button data-page="bench">Research</button>
+      </nav>
+      <button id="dataset">Dataset</button>
+    </header>
+    <main>
+      <aside>
+        <div class="row">
+          <h2>Ask DataPilot</h2>
+          <button
+            id="new"
+            title="Clear conversation"
+            aria-label="Clear conversation"
+          >
+            +
+          </button>
+        </div>
+        <div id="messages" aria-live="polite"></div>
+        <div id="suggest"></div>
+        <form id="ask">
+          <textarea
+            id="q"
+            aria-label="Ask a question"
+            placeholder="Ask about sales, profit or a scenario…"
+            rows="3"
+            maxlength="400"
+            required
+          ></textarea>
+          <div class="row">
+            <small id="engine"></small
+            ><button class="primary" id="submit">Run analysis</button>
+          </div>
+        </form>
+      </aside>
+      <article>
+        <div id="error" role="alert" hidden></div>
+        <div id="workspace"></div>
+      </article>
+    </main>
+    <dialog id="modal">
+      <div class="row">
+        <h2>Retail ledger</h2>
+        <button id="close">Close</button>
+      </div>
+      <p>
+        Import one daily record per region. Use the column names and order in
+        the sample. Prices and expenses are in rupees.
+      </p>
+      <a href="/demo.csv">Download example CSV</a>
+      <p>
+        Use ISO dates, single-word regions and whole units. Up to 30,000 rows
+        and 4 MB. Invalid rows and later duplicates are excluded. Replacing the
+        in-memory dataset clears the current analysis.
+      </p>
+      <input type="file" id="file" accept=".csv" />
+      <div class="row">
+        <button id="reset">Restore demo</button
+        ><button class="primary" id="upload">Import CSV</button>
+      </div>
+      <p id="warning"></p>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

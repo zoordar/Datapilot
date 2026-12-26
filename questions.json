@@ -1,0 +1,627 @@
+[
+  {
+    "question": "marketing change in Coastal during 2025",
+    "expected": {
+      "All": -2871877
+    }
+  },
+  {
+    "question": "revenue by month for 2024",
+    "expected": {
+      "01": 1054890921,
+      "02": 973466055,
+      "03": 1010854391,
+      "04": 923758265,
+      "05": 927754958,
+      "06": 885742143,
+      "07": 912807666,
+      "08": 930811446,
+      "09": 942152247,
+      "10": 997479049,
+      "11": 1012389577,
+      "12": 1062299613
+    }
+  },
+  {
+    "question": "Give me units for each region in 2025",
+    "expected": {
+      "Central": 56518,
+      "East": 61954,
+      "North": 41036,
+      "South": 49772,
+      "West": 60332,
+      "Coastal": 55280
+    }
+  },
+  {
+    "question": "North monthly marketing in 2024",
+    "expected": {
+      "01": 8450473,
+      "02": 8624404,
+      "03": 9631616,
+      "04": 8383805,
+      "05": 9040997,
+      "06": 8471015,
+      "07": 8400758,
+      "08": 8814282,
+      "09": 8694346,
+      "10": 9342498,
+      "11": 9244892,
+      "12": 8865097
+    }
+  },
+  {
+    "question": "Which regions are driving the net profit decline in 2025?",
+    "expected": {
+      "Central": -66344524,
+      "East": 19064553,
+      "North": -249409317,
+      "South": -118610837,
+      "West": 88086869,
+      "Coastal": 34101795
+    }
+  },
+  {
+    "question": "How much marketing in Central in 2024?",
+    "expected": {
+      "All": 98267846
+    }
+  },
+  {
+    "question": "Which regions are driving the revenue decline in 2025?",
+    "expected": {
+      "Central": -150057422,
+      "East": 24988531,
+      "North": -586630991,
+      "South": -283172338,
+      "West": 202287077,
+      "Coastal": 73930918
+    }
+  },
+  {
+    "question": "Show gross profit by region for 2025",
+    "expected": {
+      "Central": 619632495,
+      "East": 755907492,
+      "North": 547037935,
+      "South": 723730683,
+      "West": 975268443,
+      "Coastal": 961333058
+    }
+  },
+  {
+    "question": "How much revenue in North in 2024?",
+    "expected": {
+      "All": 1888731326
+    }
+  },
+  {
+    "question": "Which regions are driving the marketing decline in 2025?",
+    "expected": {
+      "Central": 4235102,
+      "East": -1910822,
+      "North": -1975674,
+      "South": -2408301,
+      "West": -1869792,
+      "Coastal": -2871877
+    }
+  },
+  {
+    "question": "Compare revenue in 2025 vs 2024",
+    "expected": {
+      "All": -718654225
+    }
+  },
+  {
+    "question": "Coastal monthly units in 2024",
+    "expected": {
+      "01": 4898,
+      "02": 4538,
+      "03": 4726,
+      "04": 4212,
+      "05": 4213,
+      "06": 4001,
+      "07": 4173,
+      "08": 4185,
+      "09": 4423,
+      "10": 4518,
+      "11": 4713,
+      "12": 4968
+    }
+  },
+  {
+    "question": "Show net profit by region for 2025",
+    "expected": {
+      "Central": 486469547,
+      "East": 621518385,
+      "North": 410199426,
+      "South": 581436106,
+      "West": 829867890,
+      "Coastal": 811826396
+    }
+  },
+  {
+    "question": "Give me net profit for each region in 2025",
+    "expected": {
+      "Central": 486469547,
+      "East": 621518385,
+      "North": 410199426,
+      "South": 581436106,
+      "West": 829867890,
+      "Coastal": 811826396
+    }
+  },
+  {
+    "question": "Which regions are driving the units decline in 2025?",
+    "expected": {
+      "Central": -6276,
+      "East": 489,
+      "North": -18215,
+      "South": -7867,
+      "West": 5095,
+      "Coastal": 1712
+    }
+  },
+  {
+    "question": "marketing by month for 2024",
+    "expected": {
+      "01": 54666529,
+      "02": 51492238,
+      "03": 55373175,
+      "04": 52230270,
+      "05": 54782928,
+      "06": 53033285,
+      "07": 54316339,
+      "08": 54304940,
+      "09": 53285510,
+      "10": 55190690,
+      "11": 53869652,
+      "12": 55463164
+    }
+  },
+  {
+    "question": "Show marketing by region for 2025",
+    "expected": {
+      "Central": 102502948,
+      "East": 102634107,
+      "North": 103988509,
+      "South": 108349577,
+      "West": 110360553,
+      "Coastal": 113371662
+    }
+  },
+  {
+    "question": "gross profit change in South during 2025",
+    "expected": {
+      "All": -121112138
+    }
+  },
+  {
+    "question": "What was total net profit in 2024?",
+    "expected": {
+      "All": 4034429211
+    }
+  },
+  {
+    "question": "Compare units in 2025 vs 2024",
+    "expected": {
+      "All": -25062
+    }
+  },
+  {
+    "question": "Year over year change in net profit by month in 2025",
+    "expected": {
+      "01": -22126470,
+      "02": -36693675,
+      "03": -22403822,
+      "04": -20345853,
+      "05": -19906444,
+      "06": -24263527,
+      "07": -27816120,
+      "08": -20671516,
+      "09": -23711262,
+      "10": -25840097,
+      "11": -24414523,
+      "12": -24918152
+    }
+  },
+  {
+    "question": "Which regions are driving the gross profit decline in 2025?",
+    "expected": {
+      "Central": -62193422,
+      "East": 17066731,
+      "North": -251474991,
+      "South": -121112138,
+      "West": 86121077,
+      "Coastal": 31130918
+    }
+  },
+  {
+    "question": "net profit by month for 2024",
+    "expected": {
+      "01": 366808792,
+      "02": 344198617,
+      "03": 351059416,
+      "04": 317991795,
+      "05": 320287830,
+      "06": 302244858,
+      "07": 313641927,
+      "08": 320112106,
+      "09": 322916937,
+      "10": 347560159,
+      "11": 356877725,
+      "12": 370729049
+    }
+  },
+  {
+    "question": "How much gross profit in West in 2024?",
+    "expected": {
+      "All": 889147366
+    }
+  },
+  {
+    "question": "Compare net profit in 2025 vs 2024",
+    "expected": {
+      "All": -293111461
+    }
+  },
+  {
+    "question": "List regional net profit in 2024",
+    "expected": {
+      "Central": 552814071,
+      "East": 602453832,
+      "North": 659608743,
+      "South": 700046943,
+      "West": 741781021,
+      "Coastal": 777724601
+    }
+  },
+  {
+    "question": "revenue change in East during 2025",
+    "expected": {
+      "All": 24988531
+    }
+  },
+  {
+    "question": "Calculate 2024 marketing for North",
+    "expected": {
+      "All": 105964183
+    }
+  },
+  {
+    "question": "Year over year change in marketing by month in 2025",
+    "expected": {
+      "01": 250752,
+      "02": -3067888,
+      "03": -809731,
+      "04": 640066,
+      "05": -208906,
+      "06": -1064052,
+      "07": 150002,
+      "08": 1025781,
+      "09": -1342446,
+      "10": 395720,
+      "11": -2192177,
+      "12": -578485
+    }
+  },
+  {
+    "question": "What was total marketing in 2024?",
+    "expected": {
+      "All": 648008720
+    }
+  },
+  {
+    "question": "What was total units in 2024?",
+    "expected": {
+      "All": 349954
+    }
+  },
+  {
+    "question": "Year over year change in gross profit by month in 2025",
+    "expected": {
+      "01": -21875718,
+      "02": -40310563,
+      "03": -23213553,
+      "04": -19705787,
+      "05": -20115350,
+      "06": -25327579,
+      "07": -27666118,
+      "08": -19645735,
+      "09": -25053708,
+      "10": -25444377,
+      "11": -26606700,
+      "12": -25496637
+    }
+  },
+  {
+    "question": "List regional marketing in 2024",
+    "expected": {
+      "Central": 98267846,
+      "East": 104544929,
+      "North": 105964183,
+      "South": 110757878,
+      "West": 112230345,
+      "Coastal": 116243539
+    }
+  },
+  {
+    "question": "Give me revenue for each region in 2025",
+    "expected": {
+      "Central": 1410884495,
+      "East": 1759562292,
+      "North": 1302100335,
+      "South": 1749033883,
+      "West": 2350838043,
+      "Coastal": 2343333058
+    }
+  },
+  {
+    "question": "East monthly net profit in 2024",
+    "expected": {
+      "01": 54262957,
+      "02": 50356580,
+      "03": 51574029,
+      "04": 48061086,
+      "05": 47085298,
+      "06": 44314819,
+      "07": 49297572,
+      "08": 48263677,
+      "09": 47618329,
+      "10": 53351634,
+      "11": 54506539,
+      "12": 53761312
+    }
+  },
+  {
+    "question": "Give me marketing for each region in 2025",
+    "expected": {
+      "Central": 102502948,
+      "East": 102634107,
+      "North": 103988509,
+      "South": 108349577,
+      "West": 110360553,
+      "Coastal": 113371662
+    }
+  },
+  {
+    "question": "Show units by region for 2025",
+    "expected": {
+      "Central": 56518,
+      "East": 61954,
+      "North": 41036,
+      "South": 49772,
+      "West": 60332,
+      "Coastal": 55280
+    }
+  },
+  {
+    "question": "West monthly revenue in 2024",
+    "expected": {
+      "01": 195081578,
+      "02": 180688471,
+      "03": 181639933,
+      "04": 174027280,
+      "05": 171504273,
+      "06": 164780778,
+      "07": 166258686,
+      "08": 171552276,
+      "09": 172414042,
+      "10": 184186458,
+      "11": 186900124,
+      "12": 199517067
+    }
+  },
+  {
+    "question": "Calculate 2024 net profit for East",
+    "expected": {
+      "All": 602453832
+    }
+  },
+  {
+    "question": "List regional revenue in 2024",
+    "expected": {
+      "Central": 1560941917,
+      "East": 1734573761,
+      "North": 1888731326,
+      "South": 2032206221,
+      "West": 2148550966,
+      "Coastal": 2269402140
+    }
+  },
+  {
+    "question": "units change in North during 2025",
+    "expected": {
+      "All": -18215
+    }
+  },
+  {
+    "question": "How much units in South in 2024?",
+    "expected": {
+      "All": 57639
+    }
+  },
+  {
+    "question": "Calculate 2024 units for Coastal",
+    "expected": {
+      "All": 53568
+    }
+  },
+  {
+    "question": "units by month for 2024",
+    "expected": {
+      "01": 31920,
+      "02": 29027,
+      "03": 30446,
+      "04": 27852,
+      "05": 27814,
+      "06": 26707,
+      "07": 27387,
+      "08": 28049,
+      "09": 28431,
+      "10": 30022,
+      "11": 30251,
+      "12": 32048
+    }
+  },
+  {
+    "question": "List regional units in 2024",
+    "expected": {
+      "Central": 62794,
+      "East": 61465,
+      "North": 59251,
+      "South": 57639,
+      "West": 55237,
+      "Coastal": 53568
+    }
+  },
+  {
+    "question": "What was total revenue in 2024?",
+    "expected": {
+      "All": 11634406331
+    }
+  },
+  {
+    "question": "How much net profit in Coastal in 2024?",
+    "expected": {
+      "All": 777724601
+    }
+  },
+  {
+    "question": "net profit change in West during 2025",
+    "expected": {
+      "All": 88086869
+    }
+  },
+  {
+    "question": "Central monthly gross profit in 2024",
+    "expected": {
+      "01": 60419798,
+      "02": 58129895,
+      "03": 58498604,
+      "04": 53293064,
+      "05": 55047740,
+      "06": 52091921,
+      "07": 53915425,
+      "08": 53284017,
+      "09": 56670992,
+      "10": 56887552,
+      "11": 60789961,
+      "12": 62796948
+    }
+  },
+  {
+    "question": "Year over year change in revenue by month in 2025",
+    "expected": {
+      "01": -61732318,
+      "02": -92871963,
+      "03": -65101153,
+      "04": -49309387,
+      "05": -48307150,
+      "06": -55122579,
+      "07": -68978118,
+      "08": -46864335,
+      "09": -59141108,
+      "10": -46995377,
+      "11": -56842900,
+      "12": -67387837
+    }
+  },
+  {
+    "question": "Calculate 2024 revenue for West",
+    "expected": {
+      "All": 2148550966
+    }
+  },
+  {
+    "question": "Show revenue by region for 2025",
+    "expected": {
+      "Central": 1410884495,
+      "East": 1759562292,
+      "North": 1302100335,
+      "South": 1749033883,
+      "West": 2350838043,
+      "Coastal": 2343333058
+    }
+  },
+  {
+    "question": "gross profit by month for 2024",
+    "expected": {
+      "01": 438494321,
+      "02": 411611855,
+      "03": 423451591,
+      "04": 386692065,
+      "05": 392089758,
+      "06": 371748143,
+      "07": 384977266,
+      "08": 391436046,
+      "09": 392672447,
+      "10": 419769849,
+      "11": 427217377,
+      "12": 443211213
+    }
+  },
+  {
+    "question": "What was total gross profit in 2024?",
+    "expected": {
+      "All": 4883371931
+    }
+  },
+  {
+    "question": "Calculate 2024 gross profit for Central",
+    "expected": {
+      "All": 681825917
+    }
+  },
+  {
+    "question": "Give me gross profit for each region in 2025",
+    "expected": {
+      "Central": 619632495,
+      "East": 755907492,
+      "North": 547037935,
+      "South": 723730683,
+      "West": 975268443,
+      "Coastal": 961333058
+    }
+  },
+  {
+    "question": "Year over year change in units by month in 2025",
+    "expected": {
+      "01": -2331,
+      "02": -2922,
+      "03": -2403,
+      "04": -1755,
+      "05": -1753,
+      "06": -1876,
+      "07": -2481,
+      "08": -1840,
+      "09": -1956,
+      "10": -1482,
+      "11": -1828,
+      "12": -2435
+    }
+  },
+  {
+    "question": "Compare gross profit in 2025 vs 2024",
+    "expected": {
+      "All": -300461825
+    }
+  },
+  {
+    "question": "Compare marketing in 2025 vs 2024",
+    "expected": {
+      "All": -6801364
+    }
+  },
+  {
+    "question": "List regional gross profit in 2024",
+    "expected": {
+      "Central": 681825917,
+      "East": 738840761,
+      "North": 798512926,
+      "South": 844842821,
+      "West": 889147366,
+      "Coastal": 930202140
+    }
+  }
+]
